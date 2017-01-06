@@ -8,6 +8,7 @@ We make it easy to implement collaborative access to any type of document.
 * [[Alternatives Overview]]
 
 **Getting Started**
+* [[Introduction]]
 * [[Client-side Implementation]]
 * [[Server-side Implementation]]
 * [[Get it All Together]]

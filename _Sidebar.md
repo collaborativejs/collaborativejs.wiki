@@ -3,6 +3,7 @@
 * [[Alternatives Overview]]
 
 **Getting Started**
+* [[Introduction]]
 * [[Client-side Implementation]]
 * [[Server-side Implementation]]
 * [[Get it All Together]]
