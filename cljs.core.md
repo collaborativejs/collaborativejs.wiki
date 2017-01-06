@@ -1,4 +1,5 @@
-# cljs.core.Operation
+# Typedefs
+## cljs.core.Operation
 ```
 {
   siteId: string,
@@ -8,7 +9,7 @@
   load: (?)
 }
 ```
-# cljs.core.Pack
+## cljs.core.Pack
 ```
 {
    docId: string,
@@ -17,14 +18,14 @@
    ops: (Array<?>|Object<number, number>)
  }
 ```
-# cljs.core.Context
+## cljs.core.Context
 ```
 {
   vector: !Object<string, cljs.core.ContextEntry>,
   size: number
 }
 ```
-# cljs.core.ContextEntry
+## cljs.core.ContextEntry
 ```
 {
   seqId: number,
@@ -32,7 +33,7 @@
   invClusterSize: number
 }
 ```
-# cljs.core.ContextDiff
+## cljs.core.ContextDiff
 ```
 Object.<string, {
   fromSeqId: number,
