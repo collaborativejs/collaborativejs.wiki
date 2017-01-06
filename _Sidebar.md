@@ -9,7 +9,8 @@
 
 **API Reference**
 * [[cljs]]
+* [[cljs.core]]
 * [[cljs.context]]
-* [[cljs.operation]]
 * [[cljs.ops.string]]
-* [[cljs.Site]]
+* [[cljs.ops.json]]
+* [[cljs.ops.xml]]

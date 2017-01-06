@@ -14,8 +14,9 @@ We make it easy to implement collaborative access to any type of document.
 
 **API Reference**
 * [[cljs]]
+* [[cljs.core]]
 * [[cljs.context]]
-* [[cljs.operation]]
 * [[cljs.ops.string]]
-* [[cljs.Site]]
+* [[cljs.ops.json]]
+* [[cljs.ops.xml]]
 
