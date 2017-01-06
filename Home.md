@@ -1,1 +1,1 @@
-Welcome to the collaborativejs wiki!
+Home!
