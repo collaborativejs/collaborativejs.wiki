@@ -1,6 +1,6 @@
 Welcome to CollaborativeJS
 ==========================
-Collaborative software for any kind of project.
+Collaborative software for any kind of project.  
 We make it easy to implement collaborative access to any type of document.
 
 **Intro**
